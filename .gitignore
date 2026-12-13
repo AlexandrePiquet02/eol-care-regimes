@@ -1,0 +1,12 @@
+# SHARE data cannot be uploaded in GitHub as the licence does not allow redistribution
+Data/
+*.dta
+
+# Python and Jupyter caches which are useless for the external user
+__pycache__/
+.ipynb_checkpoints/
+
+# editor and system files (Google Drive adds desktop.ini to folders, which is not required for the external user)
+.vscode/
+desktop.ini
+.DS_Store

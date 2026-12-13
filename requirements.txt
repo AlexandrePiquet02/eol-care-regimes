@@ -1,0 +1,15 @@
+# Packages used to run the notebooks, with the versions I used (Python 3.14).
+# Install them with:  python -m pip install -r requirements.txt
+
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+prince==0.23.1
+joblib==1.5.3
+matplotlib==3.10.8
+
+# to open and run the notebooks
+jupyterlab==4.5.6
+ipykernel==7.2.0

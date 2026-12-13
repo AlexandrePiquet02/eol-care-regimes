@@ -1,0 +1,13 @@
+\begin{tabular}{lllll}
+\toprule
+ & combinations tried & best parameters & cross-validated log-loss & sd over the folds \\
+\midrule
+multinomial logit & 31 & C = 0.00631 & 1.2519 & 0.0122 \\
+lasso logit & 19 & C = 0.06813 & 1.2508 & 0.013 \\
+naive Bayes & 49 & var\_smoothing = 17.78 & 1.3999 & 0.0029 \\
+k nearest neighbours & 22 & n\_neighbors = 300, weights = distance & 1.2999 & 0.0065 \\
+random forest & 300 & criterion = entropy, max\_depth = 15, max\_features = 0.2318, max\_samples = 0.7033, min\_samples\_leaf = 2 & 1.2702 & 0.0098 \\
+gradient boosting & 500 & l2\_regularization = 0.003492, learning\_rate = 0.00531, max\_depth = 10, max\_features = 0.08566, max\_leaf\_nodes = 16, min\_samples\_leaf = 20 & 1.2519 & 0.0124 \\
+neural network & 500 & activation = relu, alpha = 1.772, batch\_size = 128, hidden\_layer\_sizes = (128,), learning\_rate\_init = 0.0003399 & 1.2516 & 0.0111 \\
+\bottomrule
+\end{tabular}
